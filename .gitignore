@@ -4,7 +4,7 @@
 .streamlit/secrets.toml
 
 # Local SQLite databases, backups, uploads, and exports
-data/
+/data/
 *.db
 *.db-wal
 *.db-shm
