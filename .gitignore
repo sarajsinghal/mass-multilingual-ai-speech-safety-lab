@@ -1,0 +1,31 @@
+# Secrets and environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local SQLite databases, backups, uploads, and exports
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
